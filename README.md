@@ -5,7 +5,7 @@ Sistema em Python, executado pelo terminal, para gerenciar **alunos**, **planos*
 > Projeto avaliativo da disciplina **Coding** — Tecnólogo em ADS, UNINASSAU João Pessoa.
 
 ## Integrantes
-- Douglas (@douglas-dev-coder)
+- Douglas Soares (@douglas-dev-coder)
 - Bianca Menezes (@biancama08)
 
 ## Objetivo
