@@ -5,8 +5,8 @@ Sistema em Python, executado pelo terminal, para gerenciar alunos, planos e matr
 > Projeto avaliativo da disciplina **Coding** — ADS UNINASSAU João Pessoa.
 
 ## Integrantes
-- Nome 1 (@usuario-github)
-- Nome 2 (@usuario-github)
+- Douglas Soares (@douglas-dev-coder)
+- Bianca Menezes (@biancama08)
 
 ## Como executar
 Requisito: Python 3.8 ou superior.
